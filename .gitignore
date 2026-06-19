@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+.airflow-venv/
+
+# Data and generated outputs
+data/
+spark-tmp/
+*.csv
+*.parquet
+*.crc
+_SUCCESS
+
+# Airflow local runtime
+airflow/
+logs/
+
+# Secrets and generated passwords
+*password*
+*.generated
+.env
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
